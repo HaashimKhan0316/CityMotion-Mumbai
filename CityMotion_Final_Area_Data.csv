@@ -1,0 +1,17 @@
+Area_ID,Area,Area_Standardized,Vehicles,Candidate_Stop_Count,Match_Status,Traffic_Verification,Bus_Stop_Verification
+CM001,Ghatkopar,Ghatkopar,800,93,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM002,Kurla,Kurla,500,75,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM003,Bhandup,Bhandup,300,73,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM004,Thane,Thane,1000,123,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM005,Godbundar,Ghodbunder Road,600,39,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM006,Bandra,Bandra,450,108,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM007,Andheri,Andheri,700,152,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM008,MarolNaka,Marol Naka,400,40,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM009,Western express Highway(WEH),Western Express Highway,375,0,No text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM010,Tilak Nagar,Tilak Nagar,100,3,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM011,Vashi,Vashi,550,45,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM012,Nerul,Nerul,250,32,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM013,Seawoods-Darave-karave,Seawoods-Darave-Karave,350,3,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM014,CBD Belapur,CBD Belapur,375,23,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM015,Kharghar,Kharghar,650,15,Candidate text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
+CM016,Khandeshwar,Khandeshwar,200,0,No text matches,Unverified baseline - not measured traffic,Text-matched only - geographic verification pending
