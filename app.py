@@ -113,10 +113,11 @@ def download(label, data, name):
 # 5. DASHBOARD TABS
 # ==========================================
 
-bus, traffic, quality = st.tabs([
+bus, traffic, quality, transit_tab = st.tabs([
     "Bus stop explorer",
     "Advanced traffic analytics",
-    "Data quality"
+    "Data quality",
+    "Public Transport Effectiveness"
 ])
 
 
@@ -664,3 +665,7 @@ st.divider()
 st.caption(
     "CityMotion | Urban Mobility Analytics | Internship Project"
 )
+from transit import show_transit
+
+with transit_tab:
+    show_transit(root)
