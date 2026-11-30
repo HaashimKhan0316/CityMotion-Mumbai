@@ -113,11 +113,12 @@ def download(label, data, name):
 # 5. DASHBOARD TABS
 # ==========================================
 
-bus, traffic, quality, transit_tab = st.tabs([
+bus, traffic, quality, transit_tab, command_tab = st.tabs([
     "Bus stop explorer",
     "Advanced traffic analytics",
     "Data quality",
-    "Public Transport Effectiveness"
+    "Public Transport Effectiveness",
+    "Mobility Command Dashboard"
 ])
 
 
@@ -669,3 +670,7 @@ from transit import show_transit
 
 with transit_tab:
     show_transit(root)
+from mobility import show_mobility
+
+with command_tab:
+    show_mobility(root, areas, selected)
